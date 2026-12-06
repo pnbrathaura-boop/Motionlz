@@ -2,7 +2,7 @@
   <img src="docs/logo.png" alt="AbsentMotion" width="128" height="128">
 </p>
 
-# AbsentMotion
+# MotionIz
 
 <p align="center">
   <a href="https://github.com/Comett1225/AbsentMotion/releases/latest"><img alt="Latest version" src="https://img.shields.io/github/v/release/Comett1225/AbsentMotion?label=latest%20version&style=for-the-badge&color=f07850"></a>
